@@ -24,6 +24,18 @@ off the mic, solo or 1–4 players head-to-head.
 > rather than the platform-native locations, and the documented deploy path is
 > `spicetify-nix` on NixOS. Reports from other platforms welcome.
 
+## Install
+
+You need the Spotify desktop app with [Spicetify](https://spicetify.app/) applied.
+
+- **Marketplace:** Marketplace → Extensions → search "Singify" → Install.
+- **By hand:** copy [`dist/karaoke.js`](dist/karaoke.js) into Spicetify's `Extensions`
+  folder, then `spicetify config extensions karaoke.js` and `spicetify apply`.
+
+Then play a song, press `L` to load its UltraStar `.txt` and `Q` to sing. The mic is
+requested the first time you sing; if the mic list stays empty, Spotify hasn't been
+given microphone access. All hotkeys are under [Hotkeys](#hotkeys-in-spotify).
+
 ## Screenshots
 
 | | |
