@@ -2550,7 +2550,7 @@ function HelperDownNotice(props) {
   }, "Want charts to download by themselves? Run the singify helper (", /* @__PURE__ */ Spicetify.React.createElement("code", {
     style: { color: "rgba(255,255,255,0.75)" }
   }, "bun run helper"), ") —", " ", /* @__PURE__ */ Spicetify.React.createElement("a", {
-    href: "https://github.com/rupel190/singify#the-localhost-helper-serverhelperts",
+    href: "https://github.com/rupel190/singify#with-the-chart-helper",
     target: "_blank",
     rel: "noreferrer",
     style: { color: ACCENT }
