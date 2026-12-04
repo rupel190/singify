@@ -20,7 +20,7 @@ chart is lined up with Spotify's own synced lyrics, so it's in time by itself.
 
 - **From the Marketplace:** in Spotify, open **Marketplace → Extensions**, search
   **Singify**, click **Install**.
-- **By hand:** copy [`dist/karaoke.js`](dist/karaoke.js) into Spicetify's `Extensions`
+- **By hand:** copy [`dist/karaoke.js`](https://github.com/rupel190/singify/blob/main/dist/karaoke.js) into Spicetify's `Extensions`
   folder (`~/.config/spicetify/Extensions` on Linux and macOS,
   `%appdata%\spicetify\Extensions` on Windows), then run:
 
@@ -275,7 +275,7 @@ Two things follow from the value being *absolute*:
 - It makes offsets the one part of a tuned library that's **worth sharing** —
   they're small, additive, and yours. The charts themselves can never be
   redistributed (they're USDB's, hence `charts/` in `.gitignore`). See
-  [TODO.md](TODO.md).
+  [TODO.md](https://github.com/rupel190/singify/blob/main/TODO.md).
 
 **Mic sensitivity** (0–100%) is the mirror image — a property of the *mic* port
 (the detector's RMS gate), so the view is again untouched. Higher = quieter
@@ -413,7 +413,7 @@ unpushed build with `nh os switch -- --override-input singify git+file:///path/t
 
 ### Remaining work
 
-See [TODO.md](TODO.md).
+See [TODO.md](https://github.com/rupel190/singify/blob/main/TODO.md).
 
 ---
 

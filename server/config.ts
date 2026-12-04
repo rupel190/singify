@@ -14,7 +14,8 @@
  * non-existent ones are skipped — so you can point at a stable home dir AND a
  * dev repo dir and whichever exists contributes. Env override
  * SINGIFY_CHARTS_DIR is colon-separated (PATH-style). Defaults to
- * ~/.config/singify/charts plus ./charts (relative to launch dir).
+ * $XDG_DATA_HOME/singify/charts (~/.local/share/singify/charts) plus ./charts
+ * (relative to launch dir).
  */
 
 import { homedir } from "node:os";
