@@ -1195,7 +1195,7 @@ export function HelperDownNotice(props: {
       <div style={{ ...muted, fontSize: 14, color: "rgba(255,255,255,0.45)", marginTop: 18 }}>
         Want charts to download by themselves? Run the singify helper (
         <code style={{ color: "rgba(255,255,255,0.75)" }}>bun run helper</code>) —{" "}
-        <a href="https://github.com/rupel190/singify#the-localhost-helper-serverhelperts" target="_blank" rel="noreferrer" style={{ color: ACCENT }}>
+        <a href="https://github.com/rupel190/singify#with-the-chart-helper" target="_blank" rel="noreferrer" style={{ color: ACCENT }}>
           setup
         </a>
         {onReChoose && (

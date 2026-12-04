@@ -5,7 +5,7 @@
   "main": "dist/karaoke.js",
   "readme": "README.md",
   "authors": [
-    { "name": "Christoph Rippel", "url": "https://rupel.xyz" }
+    { "name": "Rupel", "url": "https://rupel.xyz" }
   ],
   "tags": ["karaoke", "lyrics", "ultrastar", "singstar", "microphone", "multiplayer"]
 }
