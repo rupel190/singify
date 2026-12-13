@@ -4803,7 +4803,7 @@ function placeOverlay() {
   if (key === placedKey)
     return;
   placedKey = key;
-  Object.assign(overlay.style, through ? { inset: "auto", left: "0", right: "0", top: `${top}px`, height: `${bottom - top}px` } : { inset: "0", left: "", right: "", top: "", height: "" }, { background: dim ? `rgba(10, 10, 14, ${SEE_THROUGH_DIM})` : "rgb(10, 10, 14)" });
+  Object.assign(overlay.style, through ? { inset: "auto", left: "0", right: "0", top: `${top}px`, height: `${bottom - top}px` } : { height: "", inset: "0" }, { background: dim ? `rgba(10, 10, 14, ${SEE_THROUGH_DIM})` : "rgb(10, 10, 14)" });
 }
 function applyBackdrop() {
   const spotifyMain = document.getElementById("main");
