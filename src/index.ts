@@ -1315,7 +1315,11 @@ function placeOverlay(): void {
     overlay.style,
     through
       ? { inset: "auto", left: "0", right: "0", top: `${top}px`, height: `${bottom - top}px` }
-      : { inset: "0", left: "", right: "", top: "", height: "" }, // full screen, follows resizes
+      : // Full screen, follows resizes. `inset` must be the LAST edge write:
+        // Object.assign applies keys in order, so clearing left/right/top after
+        // it wiped three of its four edges and left a shrink-to-fit box pinned
+        // bottom-left. `inset: "0"` already overwrites the see-through edges.
+        { height: "", inset: "0" },
     { background: dim ? `rgba(10, 10, 14, ${SEE_THROUGH_DIM})` : "rgb(10, 10, 14)" }
   );
 }
