@@ -18,8 +18,10 @@ chart is lined up with Spotify's own synced lyrics, so it's in time by itself.
 
 ## Install the extension
 
-- **From the Marketplace:** in Spotify, open **Marketplace → Extensions**, search
-  **Singify**, click **Install**.
+- **From the Marketplace:** in Spotify, open **Marketplace → Extensions**, scroll to the
+  bottom and click the arrow to load more, then search **Singify** and click **Install**.
+  Search only looks through the extensions already loaded, and Singify isn't on the
+  first page yet.
 - **By hand:** copy [`dist/karaoke.js`](https://github.com/rupel190/singify/blob/main/dist/karaoke.js) into Spicetify's `Extensions`
   folder (`~/.config/spicetify/Extensions` on Linux and macOS,
   `%appdata%\spicetify\Extensions` on Windows), then run:
